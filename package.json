@@ -1,0 +1,15 @@
+{
+  "name": "audit-agent",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "start": "node contract-scan-agent/dist/a2a-server.js"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@coinbase/x402",
+      "better-sqlite3",
+      "esbuild"
+    ]
+  }
+}
